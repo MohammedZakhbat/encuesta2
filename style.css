@@ -1,0 +1,22 @@
+body {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+h1{
+    color :blue
+}
+label {
+  font-weight: bold;
+}
+#marque {
+  width: 500px;
+}
+#marcas-favoritas{
+    width: 500px; /* longueur horizontale */
+    height: 40px;   /* hauteur */
+
+}
+#ropa-favorita{
+    width: 500px;
+    height: 20px; 
+}

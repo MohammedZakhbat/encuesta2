@@ -4,13 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1>Encuesta sobre ropa deportiva</h1>
-    <form action="">
-        <p></p>
-        <label>¿Cuál es tu marca de ropa deportiva favorita?</label> <br>
-        <input type="text" required> <br> </p>
+    <form action="marque">
+        <p>
+        <label>¿Cuál es tu marca de ropa deportiva favorita? <br>
+        <input type="text" id="marque" name="marque" required> <br> 
+        </label>
+        </p>
         <p>
         <label>¿Cuántos productos por año compras de esta marca?</label> <br>
         <input type="radio" name="" id=""> Entre uno y cinco <br>
@@ -62,18 +65,18 @@
         </p>
         <p>
         <label>¿Tienes algunas otras marcas favoritas? ¿Cuáles?</label> <br>
-        <input type="text"> <br>
+        <input type="text" id="marcas-favoritas"> <br>
         </p>
         <p>
         <label>¿Cuál es tu marca de ropa deportiva favorita?</label> <br>
-        <select name="" id="">
+        <select name="ropa-favorita" id="ropa-favorita">
             <option value="">Por la estética de los productos</option>
             <option value="">Por la estética de los productos</option>
             <option value="">Por la estética de los productos</option>
             <option value="">Por la estética de los productos</option>
         </select>
         </p>
-       <label for=""></label> <br>
+       <label for="">¿Crees que las mejores marcas son aquellas más conocidas o que tienen mayor publicidad?</label> <br>
        <p>
        <input type="radio"> Si <input type="radio"> No <input type="radio"> No lo sé
        </p>
